@@ -1003,6 +1003,508 @@
       font-weight: 600;
     }
 
+
+    /* ===================================================
+       OFFICIAL SOCIAL LINKS & WEBSITE CHANNELS STYLING
+       =================================================== */
+    .social-connect-box {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .social-connect-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .social-connect-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .social-connect-sub {
+      font-size: 0.72rem;
+      color: var(--flame-amber);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .social-channel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .social-link-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 10px 14px;
+      text-decoration: none;
+      color: #fff;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .social-link-card:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .social-link-card.yt:hover {
+      border-color: #ff0000;
+      box-shadow: 0 6px 20px rgba(255, 0, 0, 0.25);
+    }
+    .social-link-card.ig-official:hover {
+      border-color: #e1306c;
+      box-shadow: 0 6px 20px rgba(225, 48, 108, 0.3);
+    }
+    .social-link-card.ig-thasli:hover {
+      border-color: #f77737;
+      box-shadow: 0 6px 20px rgba(247, 119, 55, 0.3);
+    }
+    .social-link-card.fb:hover {
+      border-color: #1877f2;
+      box-shadow: 0 6px 20px rgba(24, 119, 242, 0.25);
+    }
+    .social-link-card.web:hover {
+      border-color: var(--flame-orange);
+      box-shadow: 0 6px 20px rgba(255, 107, 0, 0.3);
+    }
+    .social-icon-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .social-icon-circle.yt-bg {
+      background: rgba(255, 0, 0, 0.15);
+      border: 1px solid rgba(255, 0, 0, 0.3);
+      color: #ff0000;
+    }
+    .social-icon-circle.ig-bg {
+      background: linear-gradient(135deg, rgba(225, 48, 108, 0.2), rgba(131, 58, 180, 0.2));
+      border: 1px solid rgba(225, 48, 108, 0.35);
+      color: #f56040;
+    }
+    .social-icon-circle.fb-bg {
+      background: rgba(24, 119, 242, 0.15);
+      border: 1px solid rgba(24, 119, 242, 0.3);
+      color: #1877f2;
+    }
+    .social-icon-circle.web-bg {
+      background: rgba(255, 107, 0, 0.15);
+      border: 1px solid rgba(255, 107, 0, 0.35);
+      color: var(--flame-amber);
+    }
+    .social-card-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      flex-grow: 1;
+    }
+    .social-card-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #9ca3af;
+      font-weight: 600;
+    }
+    .social-card-value {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .social-card-arrow {
+      color: #6b7280;
+      font-size: 0.85rem;
+      transition: transform 0.2s ease, color 0.2s ease;
+      margin-left: auto;
+    }
+    .social-link-card:hover .social-card-arrow {
+      color: #fff;
+      transform: translateX(3px);
+    }
+
+    /* Footer Social Ribbon */
+    .footer-social-wrapper {
+      max-width: 1240px;
+      margin: 0 auto 36px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .footer-social-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .footer-social-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 16px;
+      border-radius: 980px;
+      color: #d1d5db;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+    .footer-social-pill:hover {
+      background: rgba(255, 255, 255, 0.09);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+    .footer-social-pill.yt:hover { border-color: #ff0000; color: #ff4d4d; }
+    .footer-social-pill.ig:hover { border-color: #e1306c; color: #ff5483; }
+    .footer-social-pill.fb:hover { border-color: #1877f2; color: #4b9bfa; }
+    .footer-social-pill.web:hover { border-color: var(--flame-orange); color: var(--flame-amber); }
+
+    /* Mobile Drawer Socials */
+    .drawer-socials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .drawer-social-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 8px 10px;
+      color: #e5e7eb;
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .drawer-social-btn:hover, .drawer-social-btn:active {
+      background: rgba(255, 107, 0, 0.12);
+      border-color: var(--flame-orange);
+      color: #fff;
+    }
+
+
+    /* ===================================================
+       LARGE 2-COLUMN HERO SOCIAL GRID STYLING
+       =================================================== */
+    .hero-social-grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      width: 100%;
+      max-width: 760px;
+      margin: 12px auto 0;
+    }
+    .hero-social-card-large {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(18, 18, 24, 0.85) 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: #ffffff;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
+      text-align: left;
+    }
+    .hero-social-card-large::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .hero-social-card-large:hover {
+      transform: translateY(-3px) scale(1.015);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.09) 0%, rgba(28, 28, 36, 0.98) 100%);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65);
+    }
+    .hero-social-card-large:hover::before {
+      opacity: 1;
+    }
+
+    .hero-social-card-large.web:hover {
+      border-color: var(--flame-orange);
+      box-shadow: 0 12px 32px rgba(255, 107, 0, 0.38);
+    }
+    .hero-social-card-large.yt:hover {
+      border-color: #ff0000;
+      box-shadow: 0 12px 32px rgba(255, 0, 0, 0.38);
+    }
+    .hero-social-card-large.ig-official:hover {
+      border-color: #e1306c;
+      box-shadow: 0 12px 32px rgba(225, 48, 108, 0.38);
+    }
+    .hero-social-card-large.ig-thasli:hover {
+      border-color: #f77737;
+      box-shadow: 0 12px 32px rgba(247, 119, 55, 0.38);
+    }
+    .hero-social-card-large.fb:hover {
+      border-color: #1877f2;
+      box-shadow: 0 12px 32px rgba(24, 119, 242, 0.38);
+    }
+
+    .hero-social-card-large.full-width {
+      grid-column: span 2;
+    }
+
+    .hero-social-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+    }
+    .hero-social-icon-box.web-bg {
+      background: rgba(255, 107, 0, 0.16);
+      border: 1px solid rgba(255, 107, 0, 0.4);
+      color: var(--flame-amber);
+    }
+    .hero-social-icon-box.yt-bg {
+      background: rgba(255, 0, 0, 0.16);
+      border: 1px solid rgba(255, 0, 0, 0.4);
+      color: #ff0000;
+    }
+    .hero-social-icon-box.ig-bg {
+      background: linear-gradient(135deg, rgba(225, 48, 108, 0.22), rgba(131, 58, 180, 0.22));
+      border: 1px solid rgba(225, 48, 108, 0.45);
+      color: #f56040;
+    }
+    .hero-social-icon-box.fb-bg {
+      background: rgba(24, 119, 242, 0.16);
+      border: 1px solid rgba(24, 119, 242, 0.4);
+      color: #1877f2;
+    }
+
+    .hero-social-info {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      min-width: 0;
+    }
+    .hero-social-info-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--flame-amber);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+    .hero-social-info-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .hero-social-info-sub {
+      font-size: 0.76rem;
+      color: #9ca3af;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .hero-social-action-arrow {
+      color: #6b7280;
+      font-size: 1.15rem;
+      font-weight: 700;
+      transition: all 0.25s ease;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+    .hero-social-card-large:hover .hero-social-action-arrow {
+      color: #ffffff;
+      transform: translate(3px, -3px);
+    }
+
+    @media (max-width: 640px) {
+      .hero-social-grid-2col {
+        gap: 10px !important;
+      }
+      .hero-social-card-large {
+        padding: 12px 12px !important;
+        border-radius: 14px !important;
+        gap: 10px !important;
+      }
+      .hero-social-icon-box {
+        width: 38px !important;
+        height: 38px !important;
+        border-radius: 10px !important;
+      }
+      .hero-social-icon-box svg {
+        width: 20px !important;
+        height: 20px !important;
+      }
+      .hero-social-info-label {
+        font-size: 0.62rem !important;
+      }
+      .hero-social-info-title {
+        font-size: 0.85rem !important;
+      }
+      .hero-social-info-sub {
+        font-size: 0.68rem !important;
+      }
+      .hero-social-action-arrow {
+        display: none !important;
+      }
+    }
+
+
+    /* ===================================================
+       STATS RIBBON SECTION & ALIGNMENT STYLES
+       =================================================== */
+    .stats-ribbon-section {
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      background: linear-gradient(180deg, rgba(16, 16, 22, 0.85) 0%, rgba(8, 8, 10, 0.95) 100%);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 48px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .stats-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      align-items: center;
+      position: relative;
+    }
+    .stat-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px 20px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    .stat-card:hover {
+      transform: translateY(-2px);
+    }
+    /* Elegant vertical dividers on desktop */
+    .stat-card:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 15%;
+      height: 70%;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+    }
+    .stat-num-wrapper {
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+    .stat-number {
+      font-size: clamp(2rem, 3.4vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.035em;
+      white-space: nowrap;
+      display: inline-block;
+      font-feature-settings: 'tnum';
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-label {
+      color: var(--text-gray);
+      font-size: clamp(0.82rem, 1.15vw, 0.94rem);
+      font-weight: 500;
+      line-height: 1.45;
+      max-width: 220px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    /* Tablet & Mobile Alignment: Perfect 2x2 Grid */
+    @media (max-width: 900px) {
+      .stats-ribbon-section {
+        padding: 38px 18px;
+      }
+      .stats-ribbon-inner {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 0;
+      }
+      .stat-card {
+        padding: 12px 14px;
+      }
+      .stat-card:not(:last-child)::after {
+        display: none !important;
+      }
+      /* Subtle right border on odd items in 2-col */
+      .stat-card:nth-child(odd)::after {
+        display: block !important;
+        content: '';
+        position: absolute;
+        right: 0;
+        top: 15%;
+        height: 70%;
+        width: 1px;
+        background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+      }
+    }
+
+    @media (max-width: 540px) {
+      .stats-ribbon-section {
+        padding: 30px 12px;
+      }
+      .stat-number {
+        font-size: clamp(1.65rem, 6.2vw, 2.15rem);
+      }
+      .stat-label {
+        font-size: 0.74rem;
+        max-width: 160px;
+      }
+      .stat-num-wrapper {
+        min-height: 38px;
+        margin-bottom: 4px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1046,6 +1548,7 @@
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#calculator">Fuel Savings</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="https://www.pattambiadupp.com/" target="_blank" rel="noopener noreferrer" style="color: var(--flame-amber); font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">Website <span style="font-size: 0.72rem;">↗</span></a></li>
       </ul>
 
       <div style="display: flex; gap: 12px; align-items: center;">
@@ -1069,7 +1572,31 @@
         <li><a href="#testimonials" onclick="closeDrawer()">Customer Reviews <span>→</span></a></li>
         <li><a href="#calculator" onclick="closeDrawer()">LPG Fuel Savings <span>→</span></a></li>
         <li><a href="#contact" onclick="closeDrawer()">Contact & Showroom <span>→</span></a></li>
+        <li><a href="https://www.pattambiadupp.com/" target="_blank" rel="noopener noreferrer" onclick="closeDrawer()" style="border-color: rgba(255, 107, 0, 0.35); color: #ff9e00;">Official Website (pattambiadupp.com) <span>↗</span></a></li>
       </ul>
+
+      <!-- Mobile Drawer Social Media Quick Links -->
+      <div style="margin-top: 18px;">
+        <span style="font-size: 0.72rem; color: #9ca3af; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; display: block; margin-bottom: 6px;">Follow Us On Social Media</span>
+        <div class="drawer-socials-grid">
+          <a href="https://www.youtube.com/@flametechovens5035" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#ff0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            YouTube
+          </a>
+          <a href="https://www.instagram.com/pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#e1306c"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.instagram.com/thasli_pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#f77737"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Thasleem IG
+          </a>
+          <a href="https://www.facebook.com/search/top?q=Pattambi%20adupp" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#1877f2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
 
       <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border-subtle);">
         <a href="https://wa.me/917034222915?text=Hello%20Flame%20Tech%20Plus,%20I%20want%20to%20order%20Pattambi%20Adupp." target="_blank" class="btn-flame" style="width: 100%; justify-content: center; padding: 14px; font-size: 1rem;">
@@ -1139,28 +1666,120 @@
         <div style="font-size: 0.82rem; color: #9ca3af; font-family: var(--font-ml);">
           "കേരളത്തിൽ എവിടെയും നേരിട്ട് വിളിച്ച് ബുക്ക് ചെയ്യാം • Direct Service"
         </div>
+
+        <!-- Hero Section Social Media & Website 2-Column Large Cards -->
+        <div class="hero-social-links-box" style="margin-top: 32px; display: flex; flex-direction: column; align-items: center; width: 100%;">
+          <span style="font-size: 0.78rem; font-weight: 700; color: #ff9e00; text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 4px;">
+            🌐 OFFICIAL SOCIAL MEDIA & WEBSITE
+          </span>
+          <span style="font-size: 0.82rem; color: #9ca3af; margin-bottom: 12px; font-family: var(--font-ml);">
+            ഞങ്ങളുടെ ഔദ്യോഗിക ചാനലുകൾ സന്ദർശിക്കൂ
+          </span>
+
+          <div class="hero-social-grid-2col">
+            <!-- 1. Official Website -->
+            <a href="https://www.pattambiadupp.com/" target="_blank" rel="noopener noreferrer" class="hero-social-card-large web full-width" title="Official Website: pattambiadupp.com">
+              <div class="hero-social-icon-box web-bg">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div class="hero-social-info">
+                <span class="hero-social-info-label">Official Website</span>
+                <span class="hero-social-info-title">pattambiadupp.com</span>
+                <span class="hero-social-info-sub">Complete Catalog, Photos & Pricing</span>
+              </div>
+              <span class="hero-social-action-arrow">↗</span>
+            </a>
+
+            <!-- 2. YouTube Channel -->
+            <a href="https://www.youtube.com/@flametechovens5035" target="_blank" rel="noopener noreferrer" class="hero-social-card-large yt" title="YouTube: Pattambi adupp flame tech plus">
+              <div class="hero-social-icon-box yt-bg">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </div>
+              <div class="hero-social-info">
+                <span class="hero-social-info-label">YouTube Channel</span>
+                <span class="hero-social-info-title">Pattambi adupp flame tech plus</span>
+                <span class="hero-social-info-sub">Live Cooking & Model Demos</span>
+              </div>
+              <span class="hero-social-action-arrow">↗</span>
+            </a>
+
+            <!-- 3. Facebook -->
+            <a href="https://www.facebook.com/search/top?q=Pattambi%20adupp" target="_blank" rel="noopener noreferrer" class="hero-social-card-large fb" title="Facebook: Pattambi adupp">
+              <div class="hero-social-icon-box fb-bg">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </div>
+              <div class="hero-social-info">
+                <span class="hero-social-info-label">Official Facebook</span>
+                <span class="hero-social-info-title">Pattambi adupp</span>
+                <span class="hero-social-info-sub">Customer Reviews & Photos</span>
+              </div>
+              <span class="hero-social-action-arrow">↗</span>
+            </a>
+
+            <!-- 4. Instagram (Official) -->
+            <a href="https://www.instagram.com/pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="hero-social-card-large ig-official" title="Instagram (Official): @pattambi_adupp">
+              <div class="hero-social-icon-box ig-bg">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div class="hero-social-info">
+                <span class="hero-social-info-label">Instagram (Official)</span>
+                <span class="hero-social-info-title">@pattambi_adupp</span>
+                <span class="hero-social-info-sub">Latest Product Reels</span>
+              </div>
+              <span class="hero-social-action-arrow">↗</span>
+            </a>
+
+            <!-- 5. Instagram (Thasleem) -->
+            <a href="https://www.instagram.com/thasli_pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="hero-social-card-large ig-thasli" title="Instagram (Thasleem): @thasli_pattambi_adupp">
+              <div class="hero-social-icon-box ig-bg">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div class="hero-social-info">
+                <span class="hero-social-info-label">Instagram (Thasleem)</span>
+                <span class="hero-social-info-title">@thasli_pattambi_adupp</span>
+                <span class="hero-social-info-sub">Direct Updates & DMs</span>
+              </div>
+              <span class="hero-social-action-arrow">↗</span>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Stats Ribbon -->
-  <section style="border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); background: rgba(12, 12, 15, 0.7); backdrop-filter: blur(16px); padding: 48px 24px;">
-    <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; text-align: center;">
-      <div>
-        <div style="font-size: clamp(2.4rem, 4vw, 3.8rem); font-weight: 800; line-height: 1; margin-bottom: 6px;" class="text-gradient-silver">10,000+</div>
-        <div style="color: var(--text-gray); font-size: 0.9rem;">Happy Customers Across India</div>
+  <!-- Stats Ribbon Section (Balanced Alignment & Counter Animation) -->
+  <section class="stats-ribbon-section reveal" id="stats-section">
+    <div class="stats-ribbon-inner">
+      <!-- Stat Item 1 -->
+      <div class="stat-card">
+        <div class="stat-num-wrapper">
+          <span class="stat-number text-gradient-silver counter-value" data-target="10000" data-suffix="+" data-format="comma">10,000+</span>
+        </div>
+        <div class="stat-label">Happy Customers Across India</div>
       </div>
-      <div>
-        <div style="font-size: clamp(2.4rem, 4vw, 3.8rem); font-weight: 800; line-height: 1; margin-bottom: 6px;" class="text-gradient-flame">20+ Channels</div>
-        <div style="color: var(--text-gray); font-size: 0.9rem;">Top Kerala YouTube Influencers</div>
+
+      <!-- Stat Item 2 -->
+      <div class="stat-card">
+        <div class="stat-num-wrapper">
+          <span class="stat-number text-gradient-flame counter-value" data-target="20" data-suffix="+ Channels">20+ Channels</span>
+        </div>
+        <div class="stat-label">Top Kerala YouTube Influencers</div>
       </div>
-      <div>
-        <div style="font-size: clamp(2.4rem, 4vw, 3.8rem); font-weight: 800; line-height: 1; margin-bottom: 6px;" class="text-gradient-silver">10 Years</div>
-        <div style="color: var(--text-gray); font-size: 0.9rem;">Guarantee & All Kerala Service</div>
+
+      <!-- Stat Item 3 -->
+      <div class="stat-card">
+        <div class="stat-num-wrapper">
+          <span class="stat-number text-gradient-silver counter-value" data-target="10" data-suffix=" Years">10 Years</span>
+        </div>
+        <div class="stat-label">Guarantee & All Kerala Service</div>
       </div>
-      <div>
-        <div style="font-size: clamp(2.4rem, 4vw, 3.8rem); font-weight: 800; line-height: 1; margin-bottom: 6px;" class="text-gradient-flame">100%</div>
-        <div style="color: var(--text-gray); font-size: 0.9rem;">Smokeless Indoor Guarantee</div>
+
+      <!-- Stat Item 4 -->
+      <div class="stat-card">
+        <div class="stat-num-wrapper">
+          <span class="stat-number text-gradient-flame counter-value" data-target="100" data-suffix="%">100%</span>
+        </div>
+        <div class="stat-label">Smokeless Indoor Guarantee</div>
       </div>
     </div>
   </section>
@@ -2692,6 +3311,79 @@
             </div>
           </div>
         </div>
+
+        <!-- Official Social Links & Website Box -->
+        <div class="social-connect-box">
+          <div class="social-connect-header">
+            <div class="social-connect-title">
+              <span style="color: var(--flame-orange); font-size: 1.15rem;">🌐</span>
+              <span>Official Social Media & Website</span>
+            </div>
+            <span class="social-connect-sub">Connect With Us</span>
+          </div>
+
+          <div class="social-channel-grid">
+            <!-- Official Website -->
+            <a href="https://www.pattambiadupp.com/" target="_blank" rel="noopener noreferrer" class="social-link-card web" title="Official Website: pattambiadupp.com">
+              <div class="social-icon-circle web-bg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div class="social-card-text">
+                <span class="social-card-label">Official Website</span>
+                <span class="social-card-value">pattambiadupp.com</span>
+              </div>
+              <span class="social-card-arrow">↗</span>
+            </a>
+
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@flametechovens5035" target="_blank" rel="noopener noreferrer" class="social-link-card yt" title="YouTube: Pattambi adupp flame tech plus">
+              <div class="social-icon-circle yt-bg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </div>
+              <div class="social-card-text">
+                <span class="social-card-label">YouTube Channel</span>
+                <span class="social-card-value">Pattambi adupp flame tech plus</span>
+              </div>
+              <span class="social-card-arrow">↗</span>
+            </a>
+
+            <!-- Instagram (Official) -->
+            <a href="https://www.instagram.com/pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="social-link-card ig-official" title="Instagram (Official): @pattambi_adupp">
+              <div class="social-icon-circle ig-bg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div class="social-card-text">
+                <span class="social-card-label">Instagram (Official)</span>
+                <span class="social-card-value">@pattambi_adupp</span>
+              </div>
+              <span class="social-card-arrow">↗</span>
+            </a>
+
+            <!-- Instagram (Thasleem) -->
+            <a href="https://www.instagram.com/thasli_pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="social-link-card ig-thasli" title="Instagram (Thasleem): @thasli_pattambi_adupp">
+              <div class="social-icon-circle ig-bg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div class="social-card-text">
+                <span class="social-card-label">Instagram (Thasleem)</span>
+                <span class="social-card-value">@thasli_pattambi_adupp</span>
+              </div>
+              <span class="social-card-arrow">↗</span>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/search/top?q=Pattambi%20adupp" target="_blank" rel="noopener noreferrer" class="social-link-card fb" title="Facebook: Pattambi adupp">
+              <div class="social-icon-circle fb-bg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </div>
+              <div class="social-card-text">
+                <span class="social-card-label">Facebook</span>
+                <span class="social-card-value">Pattambi adupp</span>
+              </div>
+              <span class="social-card-arrow">↗</span>
+            </a>
+          </div>
+        </div>
       </div>
 
       <div style="background: rgba(0,0,0,0.5); border: 1px solid var(--border-subtle); border-radius: 20px; padding: 32px;">
@@ -2791,6 +3483,8 @@
 
   <!-- Footer -->
   <footer>
+    
+
     <div class="footer-inner">
       <div>
         <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 6px;">
@@ -2806,7 +3500,7 @@
           Direct Factory Booking: <strong>+91 7034 222 915</strong> / <strong>+91 9037 227 631</strong>
         </div>
         <div style="text-align: center; margin-top: 6px;">
-          © 2026 Flame Tech Plus. 
+          © 2026 Flame Tech Plus. Official Portal: <a href="https://www.pattambiadupp.com/" target="_blank" rel="noopener noreferrer" style="color: var(--flame-amber); text-decoration: none;">pattambiadupp.com</a> 
         </div>
       </div>
     </div>
@@ -2937,6 +3631,74 @@ Please share delivery and final price.`);
       }
       animate();
     }
+
+    // Animated Count-Up Numbers for Stats Ribbon
+    function initStatsCounter() {
+      const statsSection = document.getElementById('stats-section');
+      if (!statsSection) return;
+
+      const counters = statsSection.querySelectorAll('.counter-value');
+      let animated = false;
+
+      function startCounting() {
+        if (animated) return;
+        animated = true;
+
+        counters.forEach(counter => {
+          const target = parseFloat(counter.getAttribute('data-target'));
+          const suffix = counter.getAttribute('data-suffix') || '';
+          const prefix = counter.getAttribute('data-prefix') || '';
+          const useComma = counter.getAttribute('data-format') === 'comma';
+          const duration = 2000; // 2 seconds smooth roll
+          const startTime = performance.now();
+
+          // Smooth cubic ease-out function
+          function easeOutCubic(t) {
+            return 1 - Math.pow(1 - t, 3);
+          }
+
+          function updateCount(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const easedProgress = easeOutCubic(progress);
+            const currentVal = Math.round(easedProgress * target);
+
+            const formattedNum = useComma ? currentVal.toLocaleString('en-IN') : currentVal;
+            counter.innerText = prefix + formattedNum + suffix;
+
+            if (progress < 1) {
+              requestAnimationFrame(updateCount);
+            } else {
+              const finalNum = useComma ? target.toLocaleString('en-IN') : target;
+              counter.innerText = prefix + finalNum + suffix;
+            }
+          }
+
+          requestAnimationFrame(updateCount);
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              startCounting();
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+        observer.observe(statsSection);
+      } else {
+        startCounting();
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initStatsCounter);
+    } else {
+      initStatsCounter();
+    }
+
   </script>
 </body>
 </html>
