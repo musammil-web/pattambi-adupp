@@ -1505,6 +1505,189 @@
       }
     }
 
+  
+    /* ===================================================
+       HERO PRODUCT IMAGE SHOWCASE ("ADIPOLI" ANIMATION & STYLES)
+       =================================================== */
+    .hero-image-showcase {
+      position: relative;
+      max-width: 900px;
+      width: 100%;
+      margin: 36px auto 36px;
+      border-radius: 26px;
+      padding: 6px;
+      background: linear-gradient(135deg, rgba(255, 107, 0, 0.4) 0%, rgba(255, 255, 255, 0.1) 50%, rgba(255, 158, 0, 0.3) 100%);
+      box-shadow: 0 25px 65px rgba(0, 0, 0, 0.85), 0 0 45px rgba(255, 107, 0, 0.22);
+      animation: heroFloat 6s ease-in-out infinite, heroFlameGlow 4s ease-in-out infinite;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+
+    .hero-image-showcase:hover {
+      transform: translateY(-6px) scale(1.015);
+      box-shadow: 0 35px 85px rgba(0, 0, 0, 0.95), 0 0 65px rgba(255, 107, 0, 0.4);
+      background: linear-gradient(135deg, rgba(255, 107, 0, 0.6) 0%, rgba(255, 255, 255, 0.18) 50%, rgba(255, 158, 0, 0.5) 100%);
+    }
+
+    .hero-image-inner {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      background: #08080a;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-image-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hero-image-showcase:hover .hero-image-inner img {
+      transform: scale(1.035);
+    }
+
+    /* Ambient glass sheen sweep */
+    .hero-image-inner::after {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(
+        60deg,
+        rgba(255, 255, 255, 0) 35%,
+        rgba(255, 255, 255, 0.09) 50%,
+        rgba(255, 255, 255, 0) 65%
+      );
+      transform: rotate(25deg);
+      pointer-events: none;
+      animation: heroShineSweep 8s infinite ease-in-out;
+    }
+
+    /* Floating badges on hero image */
+    .hero-img-badge-top {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 3;
+      background: rgba(10, 10, 14, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 107, 0, 0.45);
+      padding: 6px 14px;
+      border-radius: 980px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #ffaa00;
+      letter-spacing: 0.05em;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-img-badge-bottom {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      z-index: 3;
+      background: rgba(8, 8, 12, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 16px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #ffffff;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.65);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @keyframes heroFloat {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    @keyframes heroFlameGlow {
+      0%, 100% {
+        box-shadow: 0 25px 65px rgba(0, 0, 0, 0.85), 0 0 35px rgba(255, 107, 0, 0.2);
+      }
+      50% {
+        box-shadow: 0 30px 75px rgba(0, 0, 0, 0.9), 0 0 55px rgba(255, 107, 0, 0.38);
+      }
+    }
+
+    @keyframes heroShineSweep {
+      0% {
+        transform: translateX(-100%) rotate(25deg);
+      }
+      20%, 100% {
+        transform: translateX(100%) rotate(25deg);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero-image-showcase {
+        margin: 22px auto 26px !important;
+        border-radius: 18px !important;
+        padding: 4px !important;
+      }
+      .hero-image-inner {
+        border-radius: 15px !important;
+      }
+      .hero-img-badge-top {
+        top: 8px !important;
+        right: 8px !important;
+        font-size: 0.62rem !important;
+        padding: 4px 8px !important;
+      }
+      .hero-img-badge-bottom {
+        bottom: 8px !important;
+        left: 8px !important;
+        font-size: 0.66rem !important;
+        padding: 5px 10px !important;
+      }
+    }
+
+  
+    @media (max-width: 480px) {
+      .brand-logo-img {
+        width: 48px !important;
+        height: 48px !important;
+      }
+      .logo-text-title {
+        font-size: 0.88rem !important;
+      }
+      .logo-text-sub {
+        font-size: 0.58rem !important;
+      }
+      .btn-apple {
+        padding: 6px 10px !important;
+        font-size: 0.72rem !important;
+        gap: 4px !important;
+      }
+      .hamburger-btn {
+        width: 38px !important;
+        height: 38px !important;
+        padding: 8px !important;
+        border-radius: 10px !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1532,13 +1715,6 @@
       </a>
 
       
-      <!-- Mobile Hamburger Toggle -->
-      <button class="hamburger-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
       <ul class="nav-links">
         <li><a href="#overview">Overview</a></li>
         <li><a href="#youtubers">Our YouTubers (16)</a></li>
@@ -1551,11 +1727,18 @@
         <li><a href="https://www.pattambiadupp.com/" target="_blank" rel="noopener noreferrer" style="color: var(--flame-amber); font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">Website <span style="font-size: 0.72rem;">↗</span></a></li>
       </ul>
 
-      <div style="display: flex; gap: 12px; align-items: center;">
+      <div style="display: flex; gap: 10px; align-items: center;">
         <a href="https://wa.me/917034222915?text=Hello%20Flame%20Tech%20Plus,%20I%20want%20to%20order%20Pattambi%20Adupp." target="_blank" class="btn-apple">
           WhatsApp Booking
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
+
+        <!-- Mobile Hamburger Toggle (Right of WhatsApp Booking Button) -->
+        <button class="hamburger-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -1587,11 +1770,11 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="#e1306c"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             Instagram
           </a>
-          <a href="https://www.instagram.com/thasli_pattambi_adup/" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
+          <a href="https://www.instagram.com/thasli_pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="#f77737"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             Thasleem IG
           </a>
-          <a href="https://www.facebook.com/share/1C7reg2Dmk/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
+          <a href="https://www.facebook.com/search/top?q=Pattambi%20adupp" target="_blank" rel="noopener noreferrer" class="drawer-social-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="#1877f2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             Facebook
           </a>
@@ -1632,6 +1815,22 @@
       <div style="font-family: var(--font-ml); color: #9ca3af; font-size: 1.05rem; margin-top: 20px;">
         "പട്ടാമ്പി അടുപ്പ് — പുകയില്ലാത്ത അടുക്കള."
       </div>
+
+      <!-- Hero Product Image Showcase ("Adipoli" Look & Animation) -->
+      <div class="hero-image-showcase reveal">
+        <div class="hero-image-inner">
+          <img src="WhatsApp Image 2026-10-12 at 3.41.23 PM.jpeg" alt="Pattambi Adupp Flame Tech Plus Smokeless Firewood Stove in Modern Modular Kitchen">
+          <div class="hero-img-badge-top">
+            <span style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #ff6b00; box-shadow: 0 0 8px #ff6b00;"></span>
+            100% SMOKELESS INDOOR
+          </div>
+          <div class="hero-img-badge-bottom">
+            <span>✨</span>
+            <!-- <span style="font-family: var(--font-ml);">മോഡുലാർ കിച്ചൻ ഡിസൈൻ • ഫുഡ് ഗ്രേഡ് സ്റ്റീൽ</span> -->
+          </div>
+        </div>
+      </div>
+
 
       <div style="display: flex; gap: 16px; justify-content: center; align-items: center; margin-top: 36px; flex-wrap: wrap;">
         <a href="#products" class="btn-flame">
@@ -1704,7 +1903,7 @@
             </a>
 
             <!-- 3. Facebook -->
-            <a href="https://www.facebook.com/share/1C7reg2Dmk/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="hero-social-card-large fb" title="Facebook: Pattambi adupp">
+            <a href="https://www.facebook.com/search/top?q=Pattambi%20adupp" target="_blank" rel="noopener noreferrer" class="hero-social-card-large fb" title="Facebook: Pattambi adupp">
               <div class="hero-social-icon-box fb-bg">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
               </div>
@@ -1730,13 +1929,13 @@
             </a>
 
             <!-- 5. Instagram (Thasleem) -->
-            <a href="https://www.instagram.com/thasli_pattambi_adup/" target="_blank" rel="noopener noreferrer" class="hero-social-card-large ig-thasli" title="Instagram (Thasleem): @thasli_pattambi_adup">
+            <a href="https://www.instagram.com/thasli_pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="hero-social-card-large ig-thasli" title="Instagram (Thasleem): @thasli_pattambi_adupp">
               <div class="hero-social-icon-box ig-bg">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
               </div>
               <div class="hero-social-info">
                 <span class="hero-social-info-label">Instagram (Thasleem)</span>
-                <span class="hero-social-info-title">@thasli_pattambi_adup</span>
+                <span class="hero-social-info-title">@thasli_pattambi_adupp</span>
                 <span class="hero-social-info-sub">Direct Updates & DMs</span>
               </div>
               <span class="hero-social-action-arrow">↗</span>
@@ -3360,25 +3559,25 @@
             </a>
 
             <!-- Instagram (Thasleem) -->
-            <a href="https://www.instagram.com/thasli_pattambi_adup/" target="_blank" rel="noopener noreferrer" class="social-link-card ig-thasli" title="Instagram (Thasleem): @thasli_pattambi_adup">
+            <a href="https://www.instagram.com/thasli_pattambi_adupp/" target="_blank" rel="noopener noreferrer" class="social-link-card ig-thasli" title="Instagram (Thasleem): @thasli_pattambi_adupp">
               <div class="social-icon-circle ig-bg">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
               </div>
               <div class="social-card-text">
                 <span class="social-card-label">Instagram (Thasleem)</span>
-                <span class="social-card-value">@thasli_pattambi_adup</span>
+                <span class="social-card-value">@thasli_pattambi_adupp</span>
               </div>
               <span class="social-card-arrow">↗</span>
             </a>
 
             <!-- Facebook -->
-            <a href="https://www.facebook.com/share/1C7reg2Dmk/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-link-card fb" title="Facebook: Pattambi adupp">
+            <a href="https://www.facebook.com/search/top?q=Pattambi%20adupp" target="_blank" rel="noopener noreferrer" class="social-link-card fb" title="Facebook: Pattambi adupp">
               <div class="social-icon-circle fb-bg">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
               </div>
               <div class="social-card-text">
                 <span class="social-card-label">Facebook</span>
-                <span class="social-card-value">pattambi അടുപ്പ്</span>
+                <span class="social-card-value">Pattambi adupp</span>
               </div>
               <span class="social-card-arrow">↗</span>
             </a>
