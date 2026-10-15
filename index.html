@@ -469,6 +469,33 @@
         justify-content: center !important;
       }
 
+            /* Signature Features 2-Column Mobile Styling */
+      .features-showcase-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+      }
+      .feat-card {
+        padding: 16px 12px !important;
+        border-radius: 16px !important;
+      }
+      .feat-icon-box {
+        width: 38px !important;
+        height: 38px !important;
+        font-size: 1.15rem !important;
+        margin-bottom: 10px !important;
+      }
+      .feat-card h4 {
+        font-size: 0.88rem !important;
+        line-height: 1.25 !important;
+      }
+      .feat-card p {
+        font-size: 0.72rem !important;
+        line-height: 1.4 !important;
+      }
+      .feat-ml-sub {
+        font-size: 0.68rem !important;
+      }
+
       /* Testimonials on Mobile */
       #testimonials > div[style*="grid-template-columns"],
       .testimonials-grid {
@@ -878,8 +905,8 @@
        =================================================== */
     .features-showcase-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
       margin-bottom: 50px;
     }
     .feat-card {
@@ -1719,9 +1746,9 @@
       <ul class="nav-links">
         <li><a href="#overview">Overview</a></li>
         <li><a href="#youtubers">Our YouTubers (16)</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#products">Products & Pricing</a></li>
         <li><a href="#slab-dimensions">Slab Measurement</a></li>
+        <li><a href="#products">Products & Pricing</a></li>
+        <li><a href="#features">Features</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#calculator">Fuel Savings</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -1750,9 +1777,9 @@
       <ul class="drawer-links">
         <li><a href="#overview" onclick="closeDrawer()">Overview <span>→</span></a></li>
         <li><a href="#youtubers" onclick="closeDrawer()">Our YouTubers (16) <span>→</span></a></li>
-        <li><a href="#features" onclick="closeDrawer()">Key Features <span>→</span></a></li>
-        <li><a href="#products" onclick="closeDrawer()">Products & Pricing <span>→</span></a></li>
         <li><a href="#slab-dimensions" onclick="closeDrawer()">Slab Measurements <span>→</span></a></li>
+        <li><a href="#products" onclick="closeDrawer()">Products & Pricing <span>→</span></a></li>
+        <li><a href="#features" onclick="closeDrawer()">Key Features <span>→</span></a></li>
         <li><a href="#testimonials" onclick="closeDrawer()">Customer Reviews <span>→</span></a></li>
         <li><a href="#calculator" onclick="closeDrawer()">LPG Fuel Savings <span>→</span></a></li>
         <li><a href="#contact" onclick="closeDrawer()">Contact & Showroom <span>→</span></a></li>
@@ -1944,8 +1971,52 @@
           </div>
         </div>
       </div>
+
+<!-- Embedded Google Map Location Showcase -->
+    <div class="google-map-wrapper reveal" style="text-align: left; width: 100%; max-width: 960px; margin-top: 36px;">
+      <div class="google-map-header">
+        <div>
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+            <span class="map-live-pill">
+              <span class="map-pulse-dot"></span>
+              Official Factory Location
+            </span>
+            <span style="font-size: 0.78rem; color: #ffaa00; font-weight: 600;">● Open Mon–Sat 9AM–7:30PM</span>
+          </div>
+          <h3 style="font-size: 1.45rem; font-weight: 800; color: #fff;">Find Pattambi Factory on Google Maps</h3>
+          <p style="color: #9ca3af; font-size: 0.88rem; margin-top: 4px;">
+            Near Bridge, Guruvayoor Road, Pattambi, Palakkad District, Kerala - 679303
+          </p>
+        </div>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="https://www.google.com/maps/search/?api=1&query=Pattambi+Bridge+Guruvayoor+Road+Pattambi+Palakkad+Kerala+679303" target="_blank" rel="noopener noreferrer" class="btn-flame" style="font-size: 0.84rem; padding: 10px 20px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="display: inline-block; vertical-align: middle; margin-right: 4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            Open in Google Maps
+          </a>
+          <a href="tel:+917034222915" class="btn-secondary" style="font-size: 0.84rem; padding: 10px 18px;">
+            📞 Call For Route Assistance
+          </a>
+        </div>
+      </div>
+
+      <div class="map-frame-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3051.664444891116!2d76.17692827373126!3d10.796412589353563!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7c541b9a07793%3A0xa13e495c7f1ee624!2sPattambi%20adupp!5e1!3m2!1sen!2sin!4v1791748709959!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+
+      <div class="map-info-strip">
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+          <span>📍 <strong>Landmark:</strong> Pattambi Bridge / Guruvayoor Highway</span>
+          <span>🚚 <strong>Delivery Reach:</strong> Direct Factory Vehicle Delivery across all 14 Kerala Districts</span>
+        </div>
+        <div style="color: var(--flame-amber); font-weight: 600;">
+          ★ 100% Genuine Pattambi Adupp Directly From Factory
+        </div>
+      </div>
+    </div>
     </div>
   </section>
+
+  
 
   <!-- Stats Ribbon Section (Balanced Alignment & Counter Animation) -->
   <section class="stats-ribbon-section reveal" id="stats-section">
@@ -2417,82 +2488,71 @@
   </section>
 
   <!-- 3. PRODUCTS CATEGORIZED BY USER SPECIFICATIONS -->
-  
-  <!-- 3. KEY PRODUCT FEATURES & ADVANTAGES SECTION -->
-  <section class="section-container" id="features" style="padding-top: 30px; padding-bottom: 20px;">
+
+  <!-- 4. KITCHEN SLAB MEASUREMENT SPECIFICATIONS (WITH PHOTO) -->
+  <section class="section-container" id="slab-dimensions" style="padding-top: 10px;">
     <div class="section-header">
-      <span class="eyebrow">REVOLUTIONARY KERALA ENGINEERING</span>
-      <h2 class="headline-lg text-gradient-silver">Signature <span class="text-gradient-flame">Product Features</span></h2>
+      <span class="eyebrow">ARCHITECTURAL GUIDELINES</span>
+      <h2 class="headline-lg text-gradient-silver">Common Kitchen <span class="text-gradient-flame">Slab Measurements</span></h2>
       <p class="subtext" style="margin-top: 14px;">
-        പരമ്പരാഗത വിറകടുപ്പിന്റെ സ്വാഭാവിക രുചിയും, ആധുനിക മോഡുലാർ അടുക്കളകൾക്ക് അനുയോജ്യമായ ഏറ്റവും പുതിയ എയർഫ്ലോ സാങ്കേതികവിദ്യയും.
+        പട്ടാമ്പി അടുപ്പ് കൃത്യമായി ഇൻസ്റ്റാൾ ചെയ്യുവാൻ അടുക്കള സ്ലാബ് കോൺക്രീറ്റ് ചെയ്യുമ്പോഴും കട്ട് ചെയ്യുമ്പോഴും ശ്രദ്ധിക്കേണ്ട അളവുകൾ.
       </p>
     </div>
 
-    <!-- 8 Signature Engineering Features Grid -->
-    <div class="features-showcase-grid">
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">💨</div>
-        <h4>100% Smokeless Airflow</h4>
-        <p>
-          Special double combustion chamber and exterior stainless steel chimney pipe expel 100% smoke out of the kitchen.
-        </p>
-        <span class="feat-ml-sub">പൂർണ്ണമായും പുകയില്ലാത്ത ഇൻഡോർ അടുക്കള</span>
-      </div>
+    <div class="glass-card reveal" style="padding: 40px; border-color: rgba(255, 107, 0, 0.35); background: linear-gradient(180deg, #131318 0%, #0a0a0d 100%);">
+      <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center;">
+        
+        <!-- Architectural Rendered Slab Image -->
+        <div style="position: relative; border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.8);">
+          <img src="Industrial Fireplace Niche Dimensions.png" alt="Kitchen Slab Measurement Specifications" style="width: 100%; height: auto; display: block;">
+          <div style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); padding: 6px 14px; border-radius: 8px; font-size: 0.78rem; color: #ff9e00; font-weight: 700;">
+            
+          </div>
+        </div>
 
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🛡️</div>
-        <h4>Heavy Cast Iron Core</h4>
-        <p>
-          High-grade cast iron cylinder retains cooking heat 3x longer than ordinary stoves, ensuring rapid boiling and simmering.
-        </p>
-        <span class="feat-ml-sub">കൂടുതൽ സമയം ചൂട് നിലനിർത്തുന്ന കാസ്റ്റ് അയൺ സിലിണ്ടർ</span>
-      </div>
+        <!-- 4 Precise Dimension Metric Cards -->
+        <div>
+          <h3 style="font-size: 1.5rem; font-weight: 800; color: #fff; margin-bottom: 20px;">
+            കൃത്യമായ സ്ലാബ് അളവുകൾ (Standard Dimensions)
+          </h3>
 
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">⚙️</div>
-        <h4>2mm & 3mm Stainless Steel</h4>
-        <p>
-          Heavy structural gauge food-grade stainless steel body resists intense heat and corrosion for decades.
-        </p>
-        <span class="feat-ml-sub">തുരുമ്പ് പിടിക്കാത്ത കട്ടിയുള്ള ഫുഡ് ഗ്രേഡ് സ്റ്റീൽ ബോഡി</span>
-      </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
+              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">HEIGHT / ഉയരം</span>
+              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">22" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
+              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">തറയിൽ നിന്നുള്ള സുഖപ്രദമായ ഉയരം</div>
+            </div>
 
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🧹</div>
-        <h4>Slide-Out Ash Drawer</h4>
-        <p>
-          Smooth sliding bottom ash tray lets you safely remove ashes without touching hot embers or making the kitchen dirty.
-        </p>
-        <span class="feat-ml-sub">ചാരം മാറ്റാൻ അടിയിൽ പ്രത്യേക സ്ലൈഡിംഗ് ഡ്രോയർ</span>
-      </div>
+            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
+              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">WIDTH / വീതി</span>
+              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">32" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
+              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">ഭിത്തിയിൽ നിന്നുള്ള വീതി (Breadth)</div>
+            </div>
 
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🔥</div>
-        <h4>70% Firewood & Fuel Saving</h4>
-        <p>
-          Optimized secondary airflow extracts maximum heat from minimal dry twigs, wood chips, and coconut shells (ചിരട്ട).
-        </p>
-        <span class="feat-ml-sub">ചിരട്ടയും ചുള്ളിക്കമ്പും മതി — 70% വിറക് ലാഭം</span>
-      </div>
+            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
+              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">LENGTH / നീളം</span>
+              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">50" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
+              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">ഡബിൾ അടുപ്പിന് ആവശ്യമായ പ്ലാറ്റ്ഫോം</div>
+            </div>
 
-    
+            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
+              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">SLAB THICKNESS</span>
+              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">4" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
+              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">കോൺക്രീറ്റ് സ്ലാബ് കനം (Thickness)</div>
+            </div>
+          </div>
 
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">📐</div>
-        <h4>Modular Kitchen Friendly</h4>
-        <p>
-          Engineered to fit standard 22"x30" kitchen slab openings, modular work area platforms, and outdoor patio counters.
-        </p>
-        <span class="feat-ml-sub">ഏത് മോഡുലാർ അടുക്കളയ്ക്കും ഇണങ്ങുന്ന കോംപാക്റ്റ് ഡിസൈൻ</span>
-      </div>
+          <div style="margin-top: 24px; padding: 16px; background: rgba(255, 107, 0, 0.08); border: 1px solid rgba(255, 107, 0, 0.25); border-radius: 14px; font-size: 0.85rem; color: #e5e7eb; font-family: var(--font-ml); line-height: 1.6;">
+            💡 <strong>ഇൻസ്റ്റലേഷൻ ടിപ്പ്:</strong> പുതിയ വീട് പണിയുമ്പോൾ അല്ലെങ്കിൽ അടുക്കള പുതുക്കി പണിയുമ്പോൾ ഈ അളവിൽ സ്ലാബ് തയ്യാറാക്കിയാൽ പട്ടാമ്പി അടുപ്പ് ഏറ്റവും ഭംഗിയായി ഫിറ്റ് ചെയ്യാം. കൂടുതൽ സംശയങ്ങൾക്ക് ഞങ്ങളുടെ ടെക്നിക്കൽ ടീമിനെ വിളിക്കാം.
+          </div>
 
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🚚</div>
-        <h4>10-Years Factory Guarantee</h4>
-        <p>
-          Full 10-years manufacturer guarantee with safe doorstep delivery across all 14 districts in Kerala and video fitting guidance.
-        </p>
-        <span class="feat-ml-sub">10 വർഷത്തെ ഗ്യാരണ്ടി & കേരളത്തിലുടനീളം ഹോം ഡെലിവറി</span>
+          <div style="margin-top: 18px;">
+            <a href="tel:+917034222915" class="btn-secondary" style="font-size: 0.86rem;">
+              📞 Call Technical Advice: +91 7034 222 915
+            </a>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -2518,7 +2578,7 @@
           (₹15,000 - ₹23,000)
         </span>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 26px;">
+      <div class="products-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px;">
         
         <!-- Model 1: Best Quality 9x11 size -->
         <div class="glass-card reveal" style="padding: 0; display: flex; flex-direction: column;">
@@ -2792,7 +2852,7 @@
           (₹12,000 - ₹25,000)
         </span>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 26px;">
+      <div class="products-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px;">
         
         <!-- Model 8: Single Adupp Size 11 -->
         <div class="glass-card reveal" style="padding: 0; display: flex; flex-direction: column;">
@@ -2992,7 +3052,7 @@
           ബാർബിക്യു ഗ്രിൽ ഓവനുകൾ (Erica, Matron, Sootymini)
         </span>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 26px;">
+      <div class="products-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px;">
         
         <!-- Model 13: Erica Grill Oven -->
         <div class="glass-card reveal" style="padding: 0; display: flex; flex-direction: column; border-color: rgba(255, 107, 0, 0.3);">
@@ -3103,71 +3163,81 @@
     </div>
   </section>
 
-
-  <!-- 4. KITCHEN SLAB MEASUREMENT SPECIFICATIONS (WITH PHOTO) -->
-  <section class="section-container" id="slab-dimensions" style="padding-top: 10px;">
+  <!-- 3. KEY PRODUCT FEATURES & ADVANTAGES SECTION -->
+  <section class="section-container" id="features" style="padding-top: 30px; padding-bottom: 20px;">
     <div class="section-header">
-      <span class="eyebrow">ARCHITECTURAL GUIDELINES</span>
-      <h2 class="headline-lg text-gradient-silver">Common Kitchen <span class="text-gradient-flame">Slab Measurements</span></h2>
+      <span class="eyebrow">REVOLUTIONARY KERALA ENGINEERING</span>
+      <h2 class="headline-lg text-gradient-silver">Signature <span class="text-gradient-flame">Product Features</span></h2>
       <p class="subtext" style="margin-top: 14px;">
-        പട്ടാമ്പി അടുപ്പ് കൃത്യമായി ഇൻസ്റ്റാൾ ചെയ്യുവാൻ അടുക്കള സ്ലാബ് കോൺക്രീറ്റ് ചെയ്യുമ്പോഴും കട്ട് ചെയ്യുമ്പോഴും ശ്രദ്ധിക്കേണ്ട അളവുകൾ.
+        പരമ്പരാഗത വിറകടുപ്പിന്റെ സ്വാഭാവിക രുചിയും, ആധുനിക മോഡുലാർ അടുക്കളകൾക്ക് അനുയോജ്യമായ ഏറ്റവും പുതിയ എയർഫ്ലോ സാങ്കേതികവിദ്യയും.
       </p>
     </div>
 
-    <div class="glass-card reveal" style="padding: 40px; border-color: rgba(255, 107, 0, 0.35); background: linear-gradient(180deg, #131318 0%, #0a0a0d 100%);">
-      <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center;">
-        
-        <!-- Architectural Rendered Slab Image -->
-        <div style="position: relative; border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.8);">
-          <img src="Industrial Fireplace Niche Dimensions.png" alt="Kitchen Slab Measurement Specifications" style="width: 100%; height: auto; display: block;">
-          <div style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); padding: 6px 14px; border-radius: 8px; font-size: 0.78rem; color: #ff9e00; font-weight: 700;">
-            
-          </div>
-        </div>
+    <!-- 8 Signature Engineering Features Grid -->
+    <div class="features-showcase-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">💨</div>
+        <h4>100% Smokeless Airflow</h4>
+        <p>
+          Special double combustion chamber and exterior stainless steel chimney pipe expel 100% smoke out of the kitchen.
+        </p>
+        <span class="feat-ml-sub">പൂർണ്ണമായും പുകയില്ലാത്ത ഇൻഡോർ അടുക്കള</span>
+      </div>
 
-        <!-- 4 Precise Dimension Metric Cards -->
-        <div>
-          <h3 style="font-size: 1.5rem; font-weight: 800; color: #fff; margin-bottom: 20px;">
-            കൃത്യമായ സ്ലാബ് അളവുകൾ (Standard Dimensions)
-          </h3>
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">🛡️</div>
+        <h4>Heavy Cast Iron Core</h4>
+        <p>
+          High-grade cast iron cylinder retains cooking heat 3x longer than ordinary stoves, ensuring rapid boiling and simmering.
+        </p>
+        <span class="feat-ml-sub">കൂടുതൽ സമയം ചൂട് നിലനിർത്തുന്ന കാസ്റ്റ് അയൺ സിലിണ്ടർ</span>
+      </div>
 
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
-              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">HEIGHT / ഉയരം</span>
-              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">22" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
-              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">തറയിൽ നിന്നുള്ള സുഖപ്രദമായ ഉയരം</div>
-            </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">⚙️</div>
+        <h4>2mm & 3mm Stainless Steel</h4>
+        <p>
+          Heavy structural gauge food-grade stainless steel body resists intense heat and corrosion for decades.
+        </p>
+        <span class="feat-ml-sub">തുരുമ്പ് പിടിക്കാത്ത കട്ടിയുള്ള ഫുഡ് ഗ്രേഡ് സ്റ്റീൽ ബോഡി</span>
+      </div>
 
-            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
-              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">WIDTH / വീതി</span>
-              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">32" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
-              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">ഭിത്തിയിൽ നിന്നുള്ള വീതി (Breadth)</div>
-            </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">🧹</div>
+        <h4>Slide-Out Ash Drawer</h4>
+        <p>
+          Smooth sliding bottom ash tray lets you safely remove ashes without touching hot embers or making the kitchen dirty.
+        </p>
+        <span class="feat-ml-sub">ചാരം മാറ്റാൻ അടിയിൽ പ്രത്യേക സ്ലൈഡിംഗ് ഡ്രോയർ</span>
+      </div>
 
-            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
-              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">LENGTH / നീളം</span>
-              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">50" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
-              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">ഡബിൾ അടുപ്പിന് ആവശ്യമായ പ്ലാറ്റ്ഫോം</div>
-            </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">🔥</div>
+        <h4>70% Firewood & Fuel Saving</h4>
+        <p>
+          Optimized secondary airflow extracts maximum heat from minimal dry twigs, wood chips, and coconut shells (ചിരട്ട).
+        </p>
+        <span class="feat-ml-sub">ചിരട്ടയും ചുള്ളിക്കമ്പും മതി — 70% വിറക് ലാഭം</span>
+      </div>
 
-            <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 18px;">
-              <span style="font-size: 0.78rem; color: var(--flame-amber); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">SLAB THICKNESS</span>
-              <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px;">4" <span style="font-size: 1rem; color: #9ca3af;">Inch</span></div>
-              <div style="font-size: 0.78rem; color: #9ca3af; margin-top: 2px;">കോൺക്രീറ്റ് സ്ലാബ് കനം (Thickness)</div>
-            </div>
-          </div>
+    
 
-          <div style="margin-top: 24px; padding: 16px; background: rgba(255, 107, 0, 0.08); border: 1px solid rgba(255, 107, 0, 0.25); border-radius: 14px; font-size: 0.85rem; color: #e5e7eb; font-family: var(--font-ml); line-height: 1.6;">
-            💡 <strong>ഇൻസ്റ്റലേഷൻ ടിപ്പ്:</strong> പുതിയ വീട് പണിയുമ്പോൾ അല്ലെങ്കിൽ അടുക്കള പുതുക്കി പണിയുമ്പോൾ ഈ അളവിൽ സ്ലാബ് തയ്യാറാക്കിയാൽ പട്ടാമ്പി അടുപ്പ് ഏറ്റവും ഭംഗിയായി ഫിറ്റ് ചെയ്യാം. കൂടുതൽ സംശയങ്ങൾക്ക് ഞങ്ങളുടെ ടെക്നിക്കൽ ടീമിനെ വിളിക്കാം.
-          </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">📐</div>
+        <h4>Modular Kitchen Friendly</h4>
+        <p>
+          Engineered to fit standard 22"x30" kitchen slab openings, modular work area platforms, and outdoor patio counters.
+        </p>
+        <span class="feat-ml-sub">ഏത് മോഡുലാർ അടുക്കളയ്ക്കും ഇണങ്ങുന്ന കോംപാക്റ്റ് ഡിസൈൻ</span>
+      </div>
 
-          <div style="margin-top: 18px;">
-            <a href="tel:+917034222915" class="btn-secondary" style="font-size: 0.86rem;">
-              📞 Call Technical Advice: +91 7034 222 915
-            </a>
-          </div>
-        </div>
-
+      <div class="feat-card reveal">
+        <div class="feat-icon-box">🚚</div>
+        <h4>10-Years Factory Guarantee</h4>
+        <p>
+          Full 10-years manufacturer guarantee with safe doorstep delivery across all 14 districts in Kerala and video fitting guidance.
+        </p>
+        <span class="feat-ml-sub">10 വർഷത്തെ ഗ്യാരണ്ടി & കേരളത്തിലുടനീളം ഹോം ഡെലിവറി</span>
       </div>
     </div>
   </section>
@@ -3628,48 +3698,6 @@
             Get Instant Quote on WhatsApp
           </button>
         </form>
-      </div>
-    </div>
-  
-    <!-- Embedded Google Map Location Showcase -->
-    <div class="google-map-wrapper reveal">
-      <div class="google-map-header">
-        <div>
-          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
-            <span class="map-live-pill">
-              <span class="map-pulse-dot"></span>
-              Official Factory Location
-            </span>
-            <span style="font-size: 0.78rem; color: #ffaa00; font-weight: 600;">● Open Mon–Sat 9AM–7:30PM</span>
-          </div>
-          <h3 style="font-size: 1.45rem; font-weight: 800; color: #fff;">Find Pattambi Factory on Google Maps</h3>
-          <p style="color: #9ca3af; font-size: 0.88rem; margin-top: 4px;">
-            Near Bridge, Guruvayoor Road, Pattambi, Palakkad District, Kerala - 679303
-          </p>
-        </div>
-        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="https://www.google.com/maps/search/?api=1&query=Pattambi+Bridge+Guruvayoor+Road+Pattambi+Palakkad+Kerala+679303" target="_blank" rel="noopener noreferrer" class="btn-flame" style="font-size: 0.84rem; padding: 10px 20px;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="display: inline-block; vertical-align: middle; margin-right: 4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
-            Open in Google Maps
-          </a>
-          <a href="tel:+917034222915" class="btn-secondary" style="font-size: 0.84rem; padding: 10px 18px;">
-            📞 Call For Route Assistance
-          </a>
-        </div>
-      </div>
-
-      <div class="map-frame-container">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3051.664444891116!2d76.17692827373126!3d10.796412589353563!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7c541b9a07793%3A0xa13e495c7f1ee624!2sPattambi%20adupp!5e1!3m2!1sen!2sin!4v1791748709959!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      </div>
-
-      <div class="map-info-strip">
-        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
-          <span>📍 <strong>Landmark:</strong> Pattambi Bridge / Guruvayoor Highway</span>
-          <span>🚚 <strong>Delivery Reach:</strong> Direct Factory Vehicle Delivery across all 14 Kerala Districts</span>
-        </div>
-        <div style="color: var(--flame-amber); font-weight: 600;">
-          ★ 100% Genuine Pattambi Adupp Directly From Factory
-        </div>
       </div>
     </div>
 
