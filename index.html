@@ -1716,6 +1716,135 @@
       }
     }
 
+
+    /* Desktop, Tablet & Mobile Responsive Header */
+    .nav-blur {
+      width: 100%;
+    }
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      min-height: 64px;
+      height: auto;
+      padding: 6px clamp(12px, 2vw, 24px);
+      gap: clamp(10px, 1.4vw, 20px);
+    }
+    .logo-container {
+      min-width: 0;
+      flex-shrink: 0;
+      gap: clamp(8px, 1vw, 12px);
+    }
+    .brand-logo-img {
+      width: clamp(46px, 4.2vw, 56px) !important;
+      height: clamp(46px, 4.2vw, 56px) !important;
+      flex-shrink: 0;
+    }
+    .logo-text-title {
+      font-size: clamp(0.9rem, 1.15vw, 1.1rem);
+      white-space: nowrap;
+    }
+    .logo-text-sub {
+      font-size: clamp(0.56rem, 0.72vw, 0.68rem);
+      white-space: nowrap;
+    }
+    .nav-links {
+      gap: clamp(10px, 1.35vw, 20px);
+      flex-wrap: nowrap;
+      min-width: 0;
+    }
+    .nav-links a {
+      font-size: clamp(0.75rem, 0.88vw, 0.84rem);
+      white-space: nowrap;
+    }
+    .nav-blur .btn-apple {
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-size: clamp(0.76rem, 0.88vw, 0.86rem);
+      padding: clamp(6px, 0.65vw, 8px) clamp(12px, 1.3vw, 18px);
+    }
+    .hamburger-btn {
+      flex-shrink: 0;
+    }
+    @media (max-width: 1024px) {
+      .nav-links { display: none !important; }
+      .hamburger-btn { display: flex !important; }
+    }
+    @media (max-width: 640px) {
+      .nav-inner {
+        padding: 0 14px !important;
+        min-height: 60px !important;
+        height: 60px !important;
+        gap: 8px !important;
+      }
+      .mobile-drawer {
+        top: 60px !important;
+      }
+      .brand-logo-img {
+        width: 44px !important;
+        height: 44px !important;
+      }
+      .logo-container {
+        gap: 8px !important;
+      }
+      .logo-text-title {
+        font-size: 0.92rem !important;
+      }
+      .logo-text-sub {
+        font-size: 0.58rem !important;
+      }
+      .nav-blur .btn-apple {
+        padding: 6px 11px !important;
+        font-size: 0.74rem !important;
+      }
+      .hamburger-btn {
+        width: 40px !important;
+        height: 40px !important;
+      }
+    }
+    @media (max-width: 400px) {
+      .nav-inner {
+        padding: 0 10px !important;
+        min-height: 56px !important;
+        height: 56px !important;
+      }
+      .mobile-drawer {
+        top: 56px !important;
+      }
+      .brand-logo-img {
+        width: 38px !important;
+        height: 38px !important;
+      }
+      .logo-text-title {
+        font-size: 0.82rem !important;
+      }
+      .logo-text-sub {
+        font-size: 0.52rem !important;
+      }
+      .nav-blur .btn-apple {
+        padding: 5px 9px !important;
+        font-size: 0.68rem !important;
+        gap: 4px !important;
+      }
+      .nav-blur .btn-apple svg {
+        width: 11px !important;
+        height: 11px !important;
+      }
+      .hamburger-btn {
+        width: 36px !important;
+        height: 36px !important;
+        padding: 7px !important;
+        gap: 4px !important;
+      }
+      .hamburger-btn span {
+        width: 18px !important;
+      }
+      .hamburger-btn.is-active span:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+      }
+      .hamburger-btn.is-active span:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+      }
+    }
   </style>
 </head>
 <body>
@@ -1748,7 +1877,6 @@
         <li><a href="#youtubers">Our YouTubers (16)</a></li>
         <li><a href="#slab-dimensions">Slab Measurement</a></li>
         <li><a href="#products">Products & Pricing</a></li>
-        <li><a href="#features">Features</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#calculator">Fuel Savings</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -1779,7 +1907,6 @@
         <li><a href="#youtubers" onclick="closeDrawer()">Our YouTubers (16) <span>→</span></a></li>
         <li><a href="#slab-dimensions" onclick="closeDrawer()">Slab Measurements <span>→</span></a></li>
         <li><a href="#products" onclick="closeDrawer()">Products & Pricing <span>→</span></a></li>
-        <li><a href="#features" onclick="closeDrawer()">Key Features <span>→</span></a></li>
         <li><a href="#testimonials" onclick="closeDrawer()">Customer Reviews <span>→</span></a></li>
         <li><a href="#calculator" onclick="closeDrawer()">LPG Fuel Savings <span>→</span></a></li>
         <li><a href="#contact" onclick="closeDrawer()">Contact & Showroom <span>→</span></a></li>
@@ -1828,7 +1955,7 @@
 
     <div style="position: relative; z-index: 2; max-width: 960px; margin: 0 auto;">
       <div style="display: inline-flex; align-items: center; gap: 8px; background: rgba(255, 107, 0, 0.12); border: 1px solid rgba(251, 250, 250, 0.35); padding: 6px 16px; border-radius: 980px; font-size: 0.8rem; font-weight: 600; color: #ffffff; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 24px;">
-        ★ 15,000+ Completed Installations • 20+ Top YouTubers Choice
+        ★ 50,000+ Completed Installations • 20+ Top YouTubers Choice
       </div>
 
       <h1 class="headline-xl">
@@ -2024,7 +2151,7 @@
       <!-- Stat Item 1 -->
       <div class="stat-card">
         <div class="stat-num-wrapper">
-          <span class="stat-number text-gradient-silver counter-value" data-target="15000" data-suffix="+" data-format="comma">15,000+</span>
+          <span class="stat-number text-gradient-silver counter-value" data-target="50000" data-suffix="+" data-format="comma">50,000+</span>
         </div>
         <div class="stat-label">Happy Customers Across India</div>
       </div>
@@ -3163,84 +3290,6 @@
     </div>
   </section>
 
-  <!-- 3. KEY PRODUCT FEATURES & ADVANTAGES SECTION -->
-  <section class="section-container" id="features" style="padding-top: 30px; padding-bottom: 20px;">
-    <div class="section-header">
-      <span class="eyebrow">REVOLUTIONARY KERALA ENGINEERING</span>
-      <h2 class="headline-lg text-gradient-silver">Signature <span class="text-gradient-flame">Product Features</span></h2>
-      <p class="subtext" style="margin-top: 14px;">
-        പരമ്പരാഗത വിറകടുപ്പിന്റെ സ്വാഭാവിക രുചിയും, ആധുനിക മോഡുലാർ അടുക്കളകൾക്ക് അനുയോജ്യമായ ഏറ്റവും പുതിയ എയർഫ്ലോ സാങ്കേതികവിദ്യയും.
-      </p>
-    </div>
-
-    <!-- 8 Signature Engineering Features Grid -->
-    <div class="features-showcase-grid">
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">💨</div>
-        <h4>100% Smokeless Airflow</h4>
-        <p>
-          Special double combustion chamber and exterior stainless steel chimney pipe expel 100% smoke out of the kitchen.
-        </p>
-        <span class="feat-ml-sub">പൂർണ്ണമായും പുകയില്ലാത്ത ഇൻഡോർ അടുക്കള</span>
-      </div>
-
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🛡️</div>
-        <h4>Heavy Cast Iron Core</h4>
-        <p>
-          High-grade cast iron cylinder retains cooking heat 3x longer than ordinary stoves, ensuring rapid boiling and simmering.
-        </p>
-        <span class="feat-ml-sub">കൂടുതൽ സമയം ചൂട് നിലനിർത്തുന്ന കാസ്റ്റ് അയൺ സിലിണ്ടർ</span>
-      </div>
-
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">⚙️</div>
-        <h4>2mm & 3mm Stainless Steel</h4>
-        <p>
-          Heavy structural gauge food-grade stainless steel body resists intense heat and corrosion for decades.
-        </p>
-        <span class="feat-ml-sub">തുരുമ്പ് പിടിക്കാത്ത കട്ടിയുള്ള ഫുഡ് ഗ്രേഡ് സ്റ്റീൽ ബോഡി</span>
-      </div>
-
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🧹</div>
-        <h4>Slide-Out Ash Drawer</h4>
-        <p>
-          Smooth sliding bottom ash tray lets you safely remove ashes without touching hot embers or making the kitchen dirty.
-        </p>
-        <span class="feat-ml-sub">ചാരം മാറ്റാൻ അടിയിൽ പ്രത്യേക സ്ലൈഡിംഗ് ഡ്രോയർ</span>
-      </div>
-
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🔥</div>
-        <h4>70% Firewood & Fuel Saving</h4>
-        <p>
-          Optimized secondary airflow extracts maximum heat from minimal dry twigs, wood chips, and coconut shells (ചിരട്ട).
-        </p>
-        <span class="feat-ml-sub">ചിരട്ടയും ചുള്ളിക്കമ്പും മതി — 70% വിറക് ലാഭം</span>
-      </div>
-
-    
-
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">📐</div>
-        <h4>Modular Kitchen Friendly</h4>
-        <p>
-          Engineered to fit standard 22"x30" kitchen slab openings, modular work area platforms, and outdoor patio counters.
-        </p>
-        <span class="feat-ml-sub">ഏത് മോഡുലാർ അടുക്കളയ്ക്കും ഇണങ്ങുന്ന കോംപാക്റ്റ് ഡിസൈൻ</span>
-      </div>
-
-      <div class="feat-card reveal">
-        <div class="feat-icon-box">🚚</div>
-        <h4>10-Years Factory Guarantee</h4>
-        <p>
-          Full 10-years manufacturer guarantee with safe doorstep delivery across all 14 districts in Kerala and video fitting guidance.
-        </p>
-        <span class="feat-ml-sub">10 വർഷത്തെ ഗ്യാരണ്ടി & കേരളത്തിലുടനീളം ഹോം ഡെലിവറി</span>
-      </div>
-    </div>
-  </section>
 
   <!-- 5. TESTIMONIALS (WITH ANSHIF MOONIKKAL REPLACED & UNIQUE REVIEW) -->
   <section class="section-container" id="testimonials" style="padding-top: 20px;">
@@ -3248,7 +3297,7 @@
       <span class="eyebrow">VERIFIED REVIEWS & RATINGS</span>
       <h2 class="headline-lg text-gradient-silver">Customer <span class="text-gradient-flame">Testimonials</span></h2>
       <p class="subtext" style="margin-top: 14px;">
-        കേരളത്തിലെ 15,000-ൽ പരം സംതൃപ്ത കുടുംബങ്ങളും പ്രമുഖ യൂട്യൂബേഴ്സും പങ്കുവെച്ച യഥാർത്ഥ അനുഭവങ്ങളും റിവ്യൂകളും.
+        കേരളത്തിലെ 50,000-ൽ പരം സംതൃപ്ത കുടുംബങ്ങളും പ്രമുഖ യൂട്യൂബേഴ്സും പങ്കുവെച്ച യഥാർത്ഥ അനുഭവങ്ങളും റിവ്യൂകളും.
       </p>
     </div>
 
@@ -3260,7 +3309,7 @@
         <span class="trust-lbl">Customer Rating</span>
       </div>
       <div class="trust-stat">
-        <span class="trust-val">15,000+</span>
+        <span class="trust-val">50,000+</span>
         <div class="trust-stars" style="color: #34d399;">✦ ✦ ✦ ✦ ✦</div>
         <span class="trust-lbl">Homes Across Kerala</span>
       </div>
